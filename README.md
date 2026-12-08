@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Yukitus86/can-em-all-canafford" alt="Latest release"></a>
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/Yukitus86/can-em-all-canafford/total" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/MelonLoader-0.7.3%2B-8A2BE2" alt="MelonLoader 0.7.3+">
+  <a href="../../releases/latest"><img src="https://badgen.net/github/tag/Yukitus86/can-em-all-canafford?label=release&color=blue" alt="Latest release"></a>
+  <a href="../../releases"><img src="https://badgen.net/github/assets-dl/Yukitus86/can-em-all-canafford/total" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Windows-x64-0078D6" alt="Windows x64">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
 
